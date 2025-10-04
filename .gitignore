@@ -1,0 +1,39 @@
+# .gitignore
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# AWS SAM
+.aws-sam/
+samconfig.toml
+packaged.yaml
+
+# Poetry
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+
+# Pytest
+.pytest_cache/
+*.pytest_cache
+
+# Poetry
+*.lock
